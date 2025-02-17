@@ -58,5 +58,26 @@ def preprocess_nepali_text(text):
 
     return text.strip()  # Remove leading/trailing whitespace
 
+
 text = 'गुणस्तर हेर्दा जुत्ता एकदमै- - राम्रो! ! छ, वाउ |!'
 print(preprocess_nepali_text(text))
+
+# words = [
+#     "पढाइ",    
+#     "खेल्ने",   
+#     "सपना",     # dream
+#     "भन्नु",     # to say
+#     "लेखन",     # writing
+#     "खेलिरहेका", # playing
+#     "पढ्दै",    # studying
+#     "लेख्दै",    # writing (progressive)
+#     "सपना देख्न", # to dream
+#     "सस्तो सामान किन्ने" # to buy cheap goods
+# ]
+
+# # Pass through the stemmer function and print the results
+# stemmed_words = [nepali_stemmer(word) for word in words]
+
+# # Print the original and stemmed words
+# for original, stemmed in zip(words, stemmed_words):
+#     print(f"Original: {original} => Stemmed: {stemmed}")
