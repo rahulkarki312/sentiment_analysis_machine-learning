@@ -129,8 +129,8 @@ def preprocess_nepali_text(text):
     steps['stopwords_removed'] = tokens_no_stopwords
 
     # Step 6: Removing insignificant words
-    tokens_significant = [word for word in tokens_no_stopwords if word not in insignificant_words]
-    steps['insignificant_words_removed'] = tokens_significant
+    #tokens_significant = [word for word in tokens_no_stopwords if word not in insignificant_words]
+    #steps['insignificant_words_removed'] = tokens_significant
 
     # Step 7: Stemming
     tokens_stemmed = [nepali_stemmer(word) for word in tokens_significant]
