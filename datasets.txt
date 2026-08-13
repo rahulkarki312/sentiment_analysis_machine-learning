@@ -17,7 +17,7 @@ Testing set:
 
 So, 482 rows for training and 121 rows for testing.
 
-English Dataset: Amazon Reviews for Sentiment Analysis
+English Dataset: Amazon Reviews for Sentiment Analysis (total of 3.6 million rows)
 
 link: https://www.kaggle.com/datasets/bittlingmayer/amazonreviews
 

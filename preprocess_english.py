@@ -20,7 +20,7 @@ import seaborn as sns
 import joblib
 
 
-# take only 10000 rows for sample
+# take only 50000 rows for sample
 sample_size = 50000
 sample_df = pd.read_csv("amazon_reviews_train.csv", nrows=sample_size)
 

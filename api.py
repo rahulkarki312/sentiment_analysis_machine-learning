@@ -133,7 +133,7 @@ def preprocess_nepali_text(text):
     #steps['insignificant_words_removed'] = tokens_significant
 
     # Step 7: Stemming
-    tokens_stemmed = [nepali_stemmer(word) for word in tokens_significant]
+    tokens_stemmed = [nepali_stemmer(word) for word in tokens_no_stopwords]
     steps['stemmed'] = tokens_stemmed
 
     # Step 8: Normalize Unicode
